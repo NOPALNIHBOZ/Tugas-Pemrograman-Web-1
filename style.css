@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 20px;
+}
+
+/* Judul */
+h1 {
+    color: #2c3e50;
+}
+
+h2 {
+    color: #4CAF50;
+}
+
+h3 {
+    color: #4CAF50;
+}
+
+h4 {
+    color: #4CAF50;
+}
+/* Navigasi */
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 15px;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+/* Tabel */
+table {
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+/* Form */
+input, textarea, select {
+    width: 50%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background-color: #45a049;
+}
